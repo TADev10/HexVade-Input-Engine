@@ -2,7 +2,7 @@
 
 Windows keyboard and mouse to virtual Xbox 360 controller mapper for cloud gaming.
 
-**Status: v0.4.6 prototype — source upload pending.**
+**Status: v0.4.6 prototype**
 
 Features include 27 provisional game presets, adjustable sensitivity, favorites, profile import/export and an experimental WebView2 browser window.
 
