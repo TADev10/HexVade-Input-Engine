@@ -8,4 +8,4 @@ Features include 27 provisional game presets, adjustable sensitivity, favorites,
 
 Requires Windows, Python and ViGEmBus. Run Setup.bat then Start.bat once source is available. F8 toggles emulation; F9 cycles GTA modes. Disable emulation before typing.
 
-Game mappings, cloud compatibility and Windows runtime of this version are not fully verified. Not affiliated with Microsoft or Xbox. License review pending.
+Game mappings, cloud compatibility and Windows runtime of this version are not fully verified. Not affiliated with Microsoft or Xbox..
